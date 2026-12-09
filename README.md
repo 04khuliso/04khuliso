@@ -42,12 +42,12 @@ Digital Innovation
 1. Loan Predictor
 
 A project focused on using data and predictive techniques to support loan outcome prediction.
-Repository: 
+
 
 2. Local Hidden Gem Hub
 
 A web development project focused on helping users discover local hidden gems and interesting places.
-Repository: 
+
 
 💡 Other Projects
 
