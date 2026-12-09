@@ -79,11 +79,11 @@ Through my involvement in the VUT Computer Science Club, I have developed experi
 📫 Let's Connect
 
 <p>
-  <a href="https://github.com/04khuliso">
+ <a href="https://github.com/04khuliso">
     <img src="https://img.shields.io/badge/GitHub-04khuliso-181717?style=for-the-badge&logo=github" alt="GitHub" />
   </a>
-  <a href="https://www.linkedin.com/">
-    <img src="https://img.shields.io/badgein/khuliso-mudau-16a09a378?style=for-the-badge&logo=linkedin" alt="LinkedIn" />
+  <a href="https://www.linkedin.com/in/khuliso-mudau-16a09a378">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn" />
   </a>
 </p>
 
