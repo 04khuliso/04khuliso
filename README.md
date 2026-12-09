@@ -16,6 +16,7 @@ I enjoy turning ideas into practical digital experiences, learning new technolog
 🌱 Always exploring new technologies and improving my technical skills.
 
 🛠️ Technologies & Tools
+
 Languages and Development
 
 <p>
@@ -30,11 +31,11 @@ Tools and Platforms
 
 Areas of Interest
 
-Web Development
-Software Development
-Database Systems
-Computer Networking
-IT Support
+Web Development,
+Software Development,
+Database Systems,
+Computer Networking,
+IT Support,
 Digital Innovation
 
 🚀 Latest Projects
