@@ -42,19 +42,19 @@ Digital Innovation
 1. Loan Predictor
 
 A project focused on using data and predictive techniques to support loan outcome prediction.
-Repository: View Project
+Repository: 
 
 2. Local Hidden Gem Hub
 
 A web development project focused on helping users discover local hidden gems and interesting places.
-Repository: View Project
+Repository: 
 
 💡 Other Projects
 
 3. IMM Academic Support Programme
 
 An educational website designed to provide information about academic support services for Grade 10–12 learners.
-Technologies: HTML, CSS, JavaScript View Repository
+Technologies: HTML, CSS, JavaScript
 
 4. VUT Computer Science Club Website
 
