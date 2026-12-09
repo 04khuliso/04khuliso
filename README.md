@@ -60,18 +60,7 @@ Technologies: HTML, CSS, JavaScript View Repository
 
 A digital platform focused on student engagement, academic support, technology opportunities and community development.
 
-📊 GitHub Statistics
 
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=04khuliso&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="Khuliso's GitHub statistics" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=04khuliso&layout=compact&theme=tokyonight&hide_border=true" alt="Most used programming languages" />
-</p>
-
-📈 Contribution Activity
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=04khuliso&theme=tokyo-night&hide_border=true" width="100%" alt="GitHub contribution activity graph" />
-</p>
 
 🎯 My Goals
 
@@ -94,7 +83,7 @@ Through my involvement in the VUT Computer Science Club, I have developed experi
     <img src="https://img.shields.io/badge/GitHub-04khuliso-181717?style=for-the-badge&logo=github" alt="GitHub" />
   </a>
   <a href="https://www.linkedin.com/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" alt="LinkedIn" />
+    <img src="https://img.shields.io/badgein/khuliso-mudau-16a09a378?style=for-the-badge&logo=linkedin" alt="LinkedIn" />
   </a>
 </p>
 
